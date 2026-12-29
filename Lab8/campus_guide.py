@@ -1,5 +1,4 @@
-# Student Campus Guide
-# Credit: written with help from Claude (AI)
+
 
 graph = {
     "Helpdesk": ["IT", "Accounts", "Library"],
