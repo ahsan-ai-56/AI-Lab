@@ -1,0 +1,9 @@
+Create a single-page Python Flask app (app.py).
+Dataset: Medical Cost Personal Datasets (Kaggle). Task: regression. Target: charges.
+Model: model.pkl, a scikit-learn LinearRegression saved with joblib. Load it once at startup.
+Model columns: age, bmi, children, sex_female, sex_male, smoker_no, smoker_yes,
+region_northeast, region_northwest, region_southeast, region_southwest (0/1 for the encoded ones).
+Form inputs: age (integer 18-64), bmi (number 15-55), children (integer 0-5),
+sex (female/male), smoker (yes/no), region (northeast/northwest/southeast/southwest).
+Add a Predict button, show the result as an estimate, and show a helpful error for
+missing or invalid values. Run command: python app.py
